@@ -1,0 +1,146 @@
+InputVersion = "24.1"
+Geometry = GenFormat {
+15  C
+C H
+1  1    0.1427695292E+02    0.1500013155E+02    0.1501623867E+02
+2  1    0.1499751401E+02    0.1620973109E+02    0.1500902444E+02
+3  1    0.1499740544E+02    0.1379046851E+02    0.1500902741E+02
+4  1    0.1276228933E+02    0.1500012581E+02    0.1500276524E+02
+5  1    0.1639605207E+02    0.1620883411E+02    0.1499831621E+02
+6  1    0.1639593525E+02    0.1379121535E+02    0.1499831876E+02
+7  1    0.1710066560E+02    0.1499999472E+02    0.1499339118E+02
+8  2    0.1446343262E+02    0.1716066201E+02    0.1501439772E+02
+9  2    0.1446321138E+02    0.1283960249E+02    0.1501440147E+02
+10  2    0.1235007267E+02    0.1411937154E+02    0.1549641805E+02
+11  2    0.1235001744E+02    0.1588127367E+02    0.1549565637E+02
+12  2    0.1238120322E+02    0.1499966008E+02    0.1397678955E+02
+13  2    0.1693708412E+02    0.1715514461E+02    0.1499433928E+02
+14  2    0.1693686038E+02    0.1284484867E+02    0.1499434515E+02
+15  2    0.1819030357E+02    0.1499993580E+02    0.1498757049E+02
+}
+Driver = VelocityVerlet {
+  MovedAtoms = 1:-1
+  Steps = 200000
+  TimeStep [fs] = 0.5
+  KeepStationary = Yes
+  MDRestartFrequency = 2000
+  OutputPrefix = "temp"
+  Thermostat = Berendsen {
+    Temperature [Kelvin] = 300.0
+    Timescale [fs] = 100.0
+    AdaptFillingTemp = No
+  }
+  Velocities = {}
+  Plumed = No
+  Masses = {}
+}
+Hamiltonian = DFTB {
+  SCC = Yes
+  MaxSCCIterations = 300
+  ForceEvaluation = Dynamics
+  ThirdOrderFull = Yes
+  HCorrection = Damping {
+    Exponent = 4.0
+  }
+  HubbardDerivs = {
+    C = -0.1492
+    H = -0.1857
+  }
+  Dispersion = LennardJones {
+    Parameters = UFFParameters {}
+  }
+  SlaterKosterFiles = Type2FileNames {
+    Prefix = "/mnt/d/chemistry/3ob-3-1/skfiles/"
+    Separator = "-"
+    Suffix = ".skf"
+    LowerCaseTypeName = No
+  }
+  Filling = Fermi {
+    Temperature [K] = 1000.0
+  }
+  MaxAngularMomentum = {
+    H = "s"
+    C = "p"
+  }
+  SpinPolarisation = Colinear {
+    UnpairedElectrons = 0.0
+    RelaxTotalSpin = Yes
+    InitialSpins = {}
+  }
+  SpinConstants = {
+    H = -0.07174
+    C = {
+-0.03062  -0.02505
+-0.02505  -0.02265
+    }
+    ShellResolvedSpin = Yes
+  }
+  Solver = RelativelyRobust {}
+  Charge = 0.0
+  PolynomialRepulsive = {}
+  Hybrid = None {}
+  ShellResolvedSCC = No
+  OldSKInterpolation = No
+  ReadInitialCharges = No
+  InitialCharges = {}
+  SCCTolerance = 1.0000000000000001E-005
+  ConvergentSCCOnly = Yes
+  ElectricField = {}
+  OnSiteCorrection = {}
+  Solvation = {}
+  ElectronicConstraints = {}
+  Electrostatics = GammaFunctional {}
+  Mdftb = None {}
+  ThirdOrder = No
+  Differentiation = FiniteDiff {
+    Delta = 1.2207031250000000E-004
+  }
+  Mixer = Broyden {
+    MixingParameter = 0.20000000000000001
+    InverseJacobiWeight = 1.0000000000000000E-002
+    MinimalWeight = 1.0000000000000000
+    MaximalWeight = 100000.00000000000
+    WeightFactor = 1.0000000000000000E-002
+  }
+}
+Options = {
+  ShowFoldedCoords = No
+  WriteDetailedOut = Yes
+  WriteAutotestTag = No
+  WriteDetailedXML = No
+  WriteResultsTag = No
+  MDOutput = {}
+  RandomSeed = 0
+  WriteHS = No
+  WriteRealHS = No
+  MinimiseMemoryUsage = No
+  TimingVerbosity = 1
+  WriteCharges = Yes
+  WriteChargesAsText = No
+  BinaryAccessTypes = {
+ "stream"
+  }
+}
+Parallel = {
+  UseOmpThreads = Yes
+  Groups = 1
+  Blacs = BlockSize {
+32
+  }
+}
+ParserOptions = {
+  WriteHSDInput = Yes
+  StopAfterParsing = No
+  IgnoreUnprocessedNodes = No
+}
+Reks = None {}
+Analysis = {
+  ProjectStates = {}
+  WriteEigenvectors = No
+  WriteBandOut = Yes
+  MullikenAnalysis = Yes
+  WriteNetCharges = No
+  AtomResolvedEnergies = No
+  PrintForces = No
+}
+ExcitedState = {}

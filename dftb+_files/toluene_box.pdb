@@ -1,0 +1,21 @@
+TITLE     Great Red Oystrich Makes All Chemists Sane
+REMARK    THIS IS A SIMULATION BOX
+CRYST1   30.000   30.000   30.000  90.00  90.00  90.00 P 1           1
+MODEL        1
+HETATM    1  C1  UNK     1      14.286  15.000  15.000  1.00  0.00           C
+HETATM    2  C2  UNK     1      14.983  16.208  15.000  1.00  0.00           C
+HETATM    3  C3  UNK     1      14.983  13.792  15.000  1.00  0.00           C
+HETATM    4  C4  UNK     1      12.794  15.000  15.000  1.00  0.00           C
+HETATM    5  C5  UNK     1      16.378  16.208  15.000  1.00  0.00           C
+HETATM    6  C6  UNK     1      16.378  13.792  15.000  1.00  0.00           C
+HETATM    7  C7  UNK     1      17.075  15.000  15.000  1.00  0.00           C
+HETATM    8  H8  UNK     1      14.451  17.156  14.998  1.00  0.00           H
+HETATM    9  H9  UNK     1      14.451  12.844  14.998  1.00  0.00           H
+HETATM   10  H10 UNK     1      12.399  14.120  15.518  1.00  0.00           H
+HETATM   11  H11 UNK     1      12.399  15.881  15.518  1.00  0.00           H
+HETATM   12  H12 UNK     1      12.418  15.000  13.972  1.00  0.00           H
+HETATM   13  H13 UNK     1      16.921  17.148  14.999  1.00  0.00           H
+HETATM   14  H14 UNK     1      16.921  12.851  14.999  1.00  0.00           H
+HETATM   15  H15 UNK     1      18.161  15.000  15.000  1.00  0.00           H
+TER
+ENDMDL

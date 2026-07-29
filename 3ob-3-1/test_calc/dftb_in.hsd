@@ -1,0 +1,43 @@
+Geometry = GenFormat {
+ 3  C
+ O  H
+  1  1    0.0    0.0    0.0
+  2  2    0.0    0.757  0.586
+  3  2    0.0   -0.757  0.586
+}
+
+Hamiltonian = DFTB {
+  SCC = Yes
+  SCCTolerance = 1e-8
+  MaxSCCIterations = 200
+
+  ThirdOrderFull = Yes
+  
+  HubbardDerivs {
+    O = -0.1575
+    H = -0.1857
+  }
+
+  HCorrection = Damping {
+    Exponent = 4.00
+  }
+
+  SlaterKosterFiles = Type2FileNames {
+    Prefix = "/mnt/d/chemistry/3ob-3-1/skfiles/"
+    Separator = "-"
+    Suffix = ".skf"
+  }
+  
+  MaxAngularMomentum {
+    O = "p"
+    H = "s"
+  }
+}
+
+Options {
+  WriteDetailedOut = No
+}
+
+ParserOptions {
+  ParserVersion = 14
+}

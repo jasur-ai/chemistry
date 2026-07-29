@@ -1,0 +1,163 @@
+Geometry = GenFormat {
+16  S
+C H O
+1  1    0.1537671250E+02    0.1437166391E+02    0.1430217977E+02
+2  1    0.1439462745E+02    0.1537381380E+02    0.1416730298E+02
+3  1    0.1611091345E+02    0.1430935102E+02    0.1549269600E+02
+4  1    0.1563025636E+02    0.1335667663E+02    0.1318386624E+02
+5  1    0.1416596923E+02    0.1630417655E+02    0.1519656845E+02
+6  1    0.1591182923E+02    0.1526150998E+02    0.1650856983E+02
+7  1    0.1492629566E+02    0.1622699857E+02    0.1637499868E+02
+8  2    0.1376398776E+02    0.1543592844E+02    0.1326442418E+02
+9  2    0.1687538480E+02    0.1354704751E+02    0.1564364737E+02
+10  2    0.1579724478E+02    0.1387701919E+02    0.1225233010E+02
+11  2    0.1649792019E+02    0.1274369096E+02    0.1340895086E+02
+12  2    0.1479239112E+02    0.1268045307E+02    0.1304681780E+02
+13  2    0.1345648104E+02    0.1711803038E+02    0.1507136339E+02
+14  2    0.1649011500E+02    0.1522697557E+02    0.1742513252E+02
+15  2    0.1474148062E+02    0.1693799034E+02    0.1719444751E+02
+16  3    0.1274148062E+02    0.1293799034E+02    0.1219444751E+02
+0.0000000000E+00    0.0000000000E+00    0.0000000000E+00
+0.3000000000E+02    0.0000000000E+00    0.0000000000E+00
+0.0000000000E+00    0.3000000000E+02    0.0000000000E+00
+0.0000000000E+00    0.0000000000E+00    0.3000000000E+02
+}
+Driver = VelocityVerlet {
+  MovedAtoms = 1:-1
+  Steps = 20000
+  TimeStep [fs] = 0.5
+  KeepStationary = Yes
+  MDRestartFrequency = 200
+  OutputPrefix = "run"
+  Thermostat = Berendsen {
+    Temperature [Kelvin] = 300.0
+    Timescale [fs] = 100.0
+    AdaptFillingTemp = No
+  }
+  Velocities = {}
+  Plumed = No
+  Barostat = {}
+  Masses = {}
+}
+Hamiltonian = DFTB {
+  SCC = Yes
+  MaxSCCIterations = 300
+  ForceEvaluation = Dynamics
+  ThirdOrderFull = Yes
+  HCorrection = Damping {
+    Exponent = 4.0
+  }
+  HubbardDerivs = {
+    C = -0.1492
+    H = -0.1857
+    O = -0.1575
+  }
+  Dispersion = LennardJones {
+    Parameters = UFFParameters {}
+  }
+  SlaterKosterFiles = Type2FileNames {
+    Prefix = "/mnt/c/HOMEFOLDER/test/3ob-3-1/"
+    Separator = "-"
+    Suffix = ".skf"
+    LowerCaseTypeName = No
+  }
+  KPointsAndWeights = SupercellFolding {
+1      0    0
+0      1    0
+0      0    1
+0.0   0.0   0.0
+  }
+  Filling = Fermi {
+    Temperature [K] = 1000.0
+    IndependentKFilling = No
+  }
+  MaxAngularMomentum = {
+    H = "s"
+    C = "p"
+    O = "p"
+  }
+  SpinPolarisation = Colinear {
+    UnpairedElectrons = 0.0
+    RelaxTotalSpin = Yes
+    InitialSpins = {}
+  }
+  SpinConstants = {
+    H = -0.07174
+    C = {
+-0.03062  -0.02505
+-0.02505  -0.02265
+    }
+    O = {
+-0.03524  -0.02956
+-0.02956  -0.02785
+    }
+    ShellResolvedSpin = Yes
+  }
+  Solver = RelativelyRobust {}
+  Charge = 0.0
+  PolynomialRepulsive = {}
+  ShellResolvedSCC = No
+  OldSKInterpolation = No
+  ReadInitialCharges = No
+  InitialCharges = {}
+  SCCTolerance = 1.0000000000000001E-005
+  EwaldParameter = 0.0000000000000000
+  EwaldTolerance = 1.0000000000000001E-009
+  ConvergentSCCOnly = Yes
+  ElectricField = {}
+  OnSiteCorrection = {}
+  Solvation = {}
+  Electrostatics = GammaFunctional {}
+  ThirdOrder = No
+  Differentiation = FiniteDiff {
+    Delta = 1.2207031250000000E-004
+  }
+  Mixer = Broyden {
+    MixingParameter = 0.20000000000000001
+    InverseJacobiWeight = 1.0000000000000000E-002
+    MinimalWeight = 1.0000000000000000
+    MaximalWeight = 100000.00000000000
+    WeightFactor = 1.0000000000000000E-002
+  }
+}
+Options = {
+  ShowFoldedCoords = Yes
+  WriteDetailedOut = Yes
+  WriteAutotestTag = No
+  WriteDetailedXML = No
+  WriteResultsTag = No
+  RandomSeed = 0
+  WriteHS = No
+  WriteRealHS = No
+  MinimiseMemoryUsage = No
+  TimingVerbosity = 1
+  WriteCharges = Yes
+  WriteChargesAsText = No
+  BinaryAccessTypes = {
+ "stream"
+  }
+}
+Parallel = {
+  UseOmpThreads = Yes
+  Groups = 1
+  Blacs = BlockSize {
+32
+  }
+}
+ParserOptions = {
+  ParserVersion = 14
+  WriteHSDInput = Yes
+  StopAfterParsing = No
+  IgnoreUnprocessedNodes = No
+}
+Reks = None {}
+Analysis = {
+  ProjectStates = {}
+  WriteEigenvectors = No
+  WriteBandOut = Yes
+  MullikenAnalysis = Yes
+  WriteNetCharges = No
+  AtomResolvedEnergies = No
+  PrintForces = No
+}
+ExcitedState = {}

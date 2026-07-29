@@ -1,0 +1,1212 @@
+MD step: 0
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.857870E-07 au     0.252394E+07 Pa
+Gibbs free energy:                 -18.0283267716 H         -490.5757 eV
+Gibbs free energy including KE:    -18.0069507680 H         -489.9941 eV
+Potential Energy:                  -18.0283267716 H         -490.5757 eV
+MD Kinetic Energy:                   0.0213760036 H            0.5817 eV
+Total MD Energy:                   -18.0069507680 H         -489.9941 eV
+MD Temperature:                      0.0009500446 au         300.0000 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    2.48304789   -2.31739446   -0.43682607 au
+Dipole moment:    6.31127871   -5.89022967   -1.11030121 Debye
+MD step: 200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.354944E-06 au    -0.104428E+08 Pa
+Gibbs free energy:                 -18.0183071765 H         -490.3031 eV
+Gibbs free energy including KE:    -18.0013822457 H         -489.8425 eV
+Potential Energy:                  -18.0183071765 H         -490.3031 eV
+MD Kinetic Energy:                   0.0169249308 H            0.4606 eV
+Total MD Energy:                   -18.0013822457 H         -489.8425 eV
+MD Temperature:                      0.0007522191 au         237.5317 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    2.48711562   -2.83794807   -0.48458468 au
+Dipole moment:    6.32161785   -7.21334507   -1.23169151 Debye
+MD step: 400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.805168E-06 au    -0.236889E+08 Pa
+Gibbs free energy:                 -18.0173549940 H         -490.2772 eV
+Gibbs free energy including KE:    -17.9983916994 H         -489.7612 eV
+Potential Energy:                  -18.0173549940 H         -490.2772 eV
+MD Kinetic Energy:                   0.0189632947 H            0.5160 eV
+Total MD Energy:                   -17.9983916994 H         -489.7612 eV
+MD Temperature:                      0.0008428131 au         266.1390 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    2.46047799   -3.35302606   -0.56648151 au
+Dipole moment:    6.25391174   -8.52254284   -1.43985248 Debye
+MD step: 600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.359021E-06 au     0.105627E+08 Pa
+Gibbs free energy:                 -18.0141456243 H         -490.1898 eV
+Gibbs free energy including KE:    -17.9967413517 H         -489.7162 eV
+Potential Energy:                  -18.0141456243 H         -490.1898 eV
+MD Kinetic Energy:                   0.0174042725 H            0.4736 eV
+Total MD Energy:                   -17.9967413517 H         -489.7162 eV
+MD Temperature:                      0.0007735232 au         244.2590 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    2.38533229   -3.82585477   -0.72294171 au
+Dipole moment:    6.06291042   -9.72435363   -1.83753468 Debye
+MD step: 800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.570525E-07 au     0.167854E+07 Pa
+Gibbs free energy:                 -18.0135194292 H         -490.1728 eV
+Gibbs free energy including KE:    -17.9956416494 H         -489.6863 eV
+Potential Energy:                  -18.0135194292 H         -490.1728 eV
+MD Kinetic Energy:                   0.0178777798 H            0.4865 eV
+Total MD Energy:                   -17.9956416494 H         -489.6863 eV
+MD Temperature:                      0.0007945680 au         250.9044 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    2.09667954   -4.34626378   -0.66024335 au
+Dipole moment:    5.32922825  -11.04710150   -1.67817134 Debye
+MD step: 1000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.209783E-06 au    -0.617204E+07 Pa
+Gibbs free energy:                 -18.0191805945 H         -490.3269 eV
+Gibbs free energy including KE:    -17.9953470321 H         -489.6783 eV
+Potential Energy:                  -18.0191805945 H         -490.3269 eV
+MD Kinetic Energy:                   0.0238335623 H            0.6485 eV
+Total MD Energy:                   -17.9953470321 H         -489.6783 eV
+MD Temperature:                      0.0010592694 au         334.4904 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    2.17910790   -5.00195530   -0.80774257 au
+Dipole moment:    5.53874026  -12.71370325   -2.05307699 Debye
+MD step: 1200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.322168E-06 au    -0.947850E+07 Pa
+Gibbs free energy:                 -18.0156756002 H         -490.2315 eV
+Gibbs free energy including KE:    -17.9953246255 H         -489.6777 eV
+Potential Energy:                  -18.0156756002 H         -490.2315 eV
+MD Kinetic Energy:                   0.0203509746 H            0.5538 eV
+Total MD Energy:                   -17.9953246255 H         -489.6777 eV
+MD Temperature:                      0.0009044878 au         285.6143 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    1.93808104   -5.41229063   -0.86330490 au
+Dipole moment:    4.92611104  -13.75667172   -2.19430237 Debye
+MD step: 1400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.440232E-06 au    -0.129521E+08 Pa
+Gibbs free energy:                 -18.0208212237 H         -490.3715 eV
+Gibbs free energy including KE:    -17.9955319629 H         -489.6833 eV
+Potential Energy:                  -18.0208212237 H         -490.3715 eV
+MD Kinetic Energy:                   0.0252892608 H            0.6882 eV
+Total MD Energy:                   -17.9955319629 H         -489.6833 eV
+MD Temperature:                      0.0011239671 au         354.9203 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    1.81230809   -6.05381831   -0.87607713 au
+Dipole moment:    4.60642807  -15.38727255   -2.22676614 Debye
+MD step: 1600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.277099E-06 au     0.815252E+07 Pa
+Gibbs free energy:                 -18.0193982565 H         -490.3328 eV
+Gibbs free energy including KE:    -17.9957237065 H         -489.6886 eV
+Potential Energy:                  -18.0193982565 H         -490.3328 eV
+MD Kinetic Energy:                   0.0236745500 H            0.6442 eV
+Total MD Energy:                   -17.9957237065 H         -489.6886 eV
+MD Temperature:                      0.0010522022 au         332.2588 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    1.79357815   -6.58486186   -1.07365949 au
+Dipole moment:    4.55882129  -16.73705075   -2.72897044 Debye
+MD step: 1800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.435347E-06 au     0.128083E+08 Pa
+Gibbs free energy:                 -18.0131771187 H         -490.1635 eV
+Gibbs free energy including KE:    -17.9955678043 H         -489.6843 eV
+Potential Energy:                  -18.0131771187 H         -490.1635 eV
+MD Kinetic Energy:                   0.0176093144 H            0.4792 eV
+Total MD Energy:                   -17.9955678043 H         -489.6843 eV
+MD Temperature:                      0.0007826362 au         247.1367 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    1.61782381   -7.25458555   -1.11538465 au
+Dipole moment:    4.11209829  -18.43931870   -2.83502522 Debye
+MD step: 2000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.546563E-07 au     0.160804E+07 Pa
+Gibbs free energy:                 -18.0171711532 H         -490.2722 eV
+Gibbs free energy including KE:    -17.9959073556 H         -489.6936 eV
+Potential Energy:                  -18.0171711532 H         -490.2722 eV
+MD Kinetic Energy:                   0.0212637976 H            0.5786 eV
+Total MD Energy:                   -17.9959073556 H         -489.6936 eV
+MD Temperature:                      0.0009450577 au         298.4253 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    1.59597940   -8.03544928   -1.21357424 au
+Dipole moment:    4.05657533  -20.42407650   -3.08459829 Debye
+MD step: 2200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.737747E-06 au    -0.217053E+08 Pa
+Gibbs free energy:                 -18.0183350904 H         -490.3038 eV
+Gibbs free energy including KE:    -17.9963711175 H         -489.7062 eV
+Potential Energy:                  -18.0183350904 H         -490.3038 eV
+MD Kinetic Energy:                   0.0219639730 H            0.5977 eV
+Total MD Energy:                   -17.9963711175 H         -489.7062 eV
+MD Temperature:                      0.0009761766 au         308.2518 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    1.44462546   -8.83979859   -1.28172584 au
+Dipole moment:    3.67187197  -22.46852868   -3.25782240 Debye
+MD step: 2400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.118443E-06 au    -0.348470E+07 Pa
+Gibbs free energy:                 -18.0200907118 H         -490.3516 eV
+Gibbs free energy including KE:    -17.9970002315 H         -489.7233 eV
+Potential Energy:                  -18.0200907118 H         -490.3516 eV
+MD Kinetic Energy:                   0.0230904803 H            0.6283 eV
+Total MD Energy:                   -17.9970002315 H         -489.7233 eV
+MD Temperature:                      0.0010262436 au         324.0617 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    1.43992205   -9.88420172   -1.45270252 au
+Dipole moment:    3.65991708  -25.12313686   -3.69240180 Debye
+MD step: 2600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.654930E-06 au     0.192687E+08 Pa
+Gibbs free energy:                 -18.0201333454 H         -490.3528 eV
+Gibbs free energy including KE:    -17.9979553069 H         -489.7493 eV
+Potential Energy:                  -18.0201333454 H         -490.3528 eV
+MD Kinetic Energy:                   0.0221780385 H            0.6035 eV
+Total MD Energy:                   -17.9979553069 H         -489.7493 eV
+MD Temperature:                      0.0009856906 au         311.2561 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    1.23965509  -10.64353172   -1.40956020 au
+Dipole moment:    3.15088920  -27.05316137   -3.58274494 Debye
+MD step: 2800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.214136E-06 au     0.630009E+07 Pa
+Gibbs free energy:                 -18.0171243940 H         -490.2709 eV
+Gibbs free energy including KE:    -17.9985453948 H         -489.7653 eV
+Potential Energy:                  -18.0171243940 H         -490.2709 eV
+MD Kinetic Energy:                   0.0185789992 H            0.5056 eV
+Total MD Energy:                   -17.9985453948 H         -489.7653 eV
+MD Temperature:                      0.0008257333 au         260.7456 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    1.08960377  -12.11021400   -1.44549535 au
+Dipole moment:    2.76949677  -30.78109617   -3.67408300 Debye
+MD step: 3000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.120411E-06 au     0.354260E+07 Pa
+Gibbs free energy:                 -18.0238572350 H         -490.4541 eV
+Gibbs free energy including KE:    -17.9991809767 H         -489.7826 eV
+Potential Energy:                  -18.0238572350 H         -490.4541 eV
+MD Kinetic Energy:                   0.0246762583 H            0.6715 eV
+Total MD Energy:                   -17.9991809767 H         -489.7826 eV
+MD Temperature:                      0.0010967226 au         346.3172 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    0.90195293  -13.45093035   -1.49853010 au
+Dipole moment:    2.29253586  -34.18885750   -3.80888391 Debye
+MD step: 3200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.303292E-06 au    -0.892315E+07 Pa
+Gibbs free energy:                 -18.0231673133 H         -490.4353 eV
+Gibbs free energy including KE:    -18.0003141184 H         -489.8135 eV
+Potential Energy:                  -18.0231673133 H         -490.4353 eV
+MD Kinetic Energy:                   0.0228531950 H            0.6219 eV
+Total MD Energy:                   -18.0003141184 H         -489.8135 eV
+MD Temperature:                      0.0010156976 au         320.7315 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    0.47783088  -14.89570710   -1.41385626 au
+Dipole moment:    1.21452504  -37.86111398   -3.59366444 Debye
+MD step: 3400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.446846E-06 au    -0.131467E+08 Pa
+Gibbs free energy:                 -18.0215706529 H         -490.3919 eV
+Gibbs free energy including KE:    -18.0012292064 H         -489.8384 eV
+Potential Energy:                  -18.0215706529 H         -490.3919 eV
+MD Kinetic Energy:                   0.0203414465 H            0.5535 eV
+Total MD Energy:                   -18.0012292064 H         -489.8384 eV
+MD Temperature:                      0.0009040643 au         285.4806 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:    0.06813377  -15.09043711   -1.19852039 au
+Dipole moment:    0.17317878  -38.35606836   -3.04633521 Debye
+MD step: 3600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.375205E-06 au     0.110389E+08 Pa
+Gibbs free energy:                 -18.0209390872 H         -490.3747 eV
+Gibbs free energy including KE:    -18.0010583835 H         -489.8337 eV
+Potential Energy:                  -18.0209390872 H         -490.3747 eV
+MD Kinetic Energy:                   0.0198807037 H            0.5410 eV
+Total MD Energy:                   -18.0010583835 H         -489.8337 eV
+MD Temperature:                      0.0008835868 au         279.0143 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -0.33613974  -13.84334109   -0.82290113 au
+Dipole moment:   -0.85438206  -35.18626618   -2.09160621 Debye
+MD step: 3800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.424832E-06 au     0.124990E+08 Pa
+Gibbs free energy:                 -18.0219782947 H         -490.4030 eV
+Gibbs free energy including KE:    -18.0001769461 H         -489.8097 eV
+Potential Energy:                  -18.0219782947 H         -490.4030 eV
+MD Kinetic Energy:                   0.0218013486 H            0.5932 eV
+Total MD Energy:                   -18.0001769461 H         -489.8097 eV
+MD Temperature:                      0.0009689488 au         305.9695 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -0.62534218  -13.10582405   -0.46966636 au
+Dipole moment:   -1.58946140  -33.31168469   -1.19377292 Debye
+MD step: 4000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.138565E-06 au    -0.407672E+07 Pa
+Gibbs free energy:                 -18.0219633426 H         -490.4026 eV
+Gibbs free energy including KE:    -17.9992683175 H         -489.7850 eV
+Potential Energy:                  -18.0219633426 H         -490.4026 eV
+MD Kinetic Energy:                   0.0226950251 H            0.6176 eV
+Total MD Energy:                   -17.9992683175 H         -489.7850 eV
+MD Temperature:                      0.0010086678 au         318.5117 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -0.96695853  -13.20580118   -0.14871940 au
+Dipole moment:   -2.45776363  -33.56580124   -0.37800705 Debye
+MD step: 4200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.235781E-06 au    -0.693692E+07 Pa
+Gibbs free energy:                 -18.0175524072 H         -490.2825 eV
+Gibbs free energy including KE:    -17.9983950567 H         -489.7612 eV
+Potential Energy:                  -18.0175524072 H         -490.2825 eV
+MD Kinetic Energy:                   0.0191573505 H            0.5213 eV
+Total MD Energy:                   -17.9983950567 H         -489.7612 eV
+MD Temperature:                      0.0008514378 au         268.8625 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -1.34433166  -13.70284170    0.19983624 au
+Dipole moment:   -3.41695052  -34.82915234    0.50793309 Debye
+MD step: 4400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.183986E-06 au     0.541306E+07 Pa
+Gibbs free energy:                 -18.0212699508 H         -490.3837 eV
+Gibbs free energy including KE:    -17.9979714880 H         -489.7497 eV
+Potential Energy:                  -18.0212699508 H         -490.3837 eV
+MD Kinetic Energy:                   0.0232984628 H            0.6340 eV
+Total MD Energy:                   -17.9979714880 H         -489.7497 eV
+MD Temperature:                      0.0010354872 au         326.9806 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -1.60369215  -13.41247977    0.50205899 au
+Dipole moment:   -4.07617919  -34.09112584    1.27610678 Debye
+MD step: 4600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.420647E-06 au     0.123759E+08 Pa
+Gibbs free energy:                 -18.0197294625 H         -490.3418 eV
+Gibbs free energy including KE:    -17.9979777813 H         -489.7499 eV
+Potential Energy:                  -18.0197294625 H         -490.3418 eV
+MD Kinetic Energy:                   0.0217516812 H            0.5919 eV
+Total MD Energy:                   -17.9979777813 H         -489.7499 eV
+MD Temperature:                      0.0009667414 au         305.2724 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -1.91752953  -13.60684060    0.76480854 au
+Dipole moment:   -4.87387431  -34.58514184    1.94394956 Debye
+MD step: 4800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.864485E-07 au     0.254340E+07 Pa
+Gibbs free energy:                 -18.0194542327 H         -490.3343 eV
+Gibbs free energy including KE:    -17.9977182240 H         -489.7428 eV
+Potential Energy:                  -18.0194542327 H         -490.3343 eV
+MD Kinetic Energy:                   0.0217360088 H            0.5915 eV
+Total MD Energy:                   -17.9977182240 H         -489.7428 eV
+MD Temperature:                      0.0009660448 au         305.0525 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -2.27299612  -14.45157525    1.22141756 au
+Dipole moment:   -5.77738034  -36.73224334    3.10453402 Debye
+MD step: 5000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.490578E-07 au    -0.144333E+07 Pa
+Gibbs free energy:                 -18.0171805623 H         -490.2724 eV
+Gibbs free energy including KE:    -17.9976697998 H         -489.7415 eV
+Potential Energy:                  -18.0171805623 H         -490.2724 eV
+MD Kinetic Energy:                   0.0195107625 H            0.5309 eV
+Total MD Energy:                   -17.9976697998 H         -489.7415 eV
+MD Temperature:                      0.0008671450 au         273.8224 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -2.53463962  -14.11370116    1.43381174 au
+Dipole moment:   -6.44241183  -35.87345298    3.64438622 Debye
+MD step: 5200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.942712E-06 au    -0.277355E+08 Pa
+Gibbs free energy:                 -18.0154746828 H         -490.2260 eV
+Gibbs free energy including KE:    -17.9972976687 H         -489.7314 eV
+Potential Energy:                  -18.0154746828 H         -490.2260 eV
+MD Kinetic Energy:                   0.0181770142 H            0.4946 eV
+Total MD Energy:                   -17.9972976687 H         -489.7314 eV
+MD Temperature:                      0.0008078673 au         255.1040 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -3.00768256  -15.13706414    1.83837571 au
+Dipole moment:   -7.64476714  -38.47458244    4.67268534 Debye
+MD step: 5400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.358650E-06 au    -0.105518E+08 Pa
+Gibbs free energy:                 -18.0210749408 H         -490.3784 eV
+Gibbs free energy including KE:    -17.9970742812 H         -489.7253 eV
+Potential Energy:                  -18.0210749408 H         -490.3784 eV
+MD Kinetic Energy:                   0.0240006597 H            0.6531 eV
+Total MD Energy:                   -17.9970742812 H         -489.7253 eV
+MD Temperature:                      0.0010666960 au         336.8355 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -3.11841073  -14.53459894    2.06136964 au
+Dipole moment:   -7.92621009  -36.94326853    5.23947942 Debye
+MD step: 5600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.500222E-06 au     0.147170E+08 Pa
+Gibbs free energy:                 -18.0171037574 H         -490.2703 eV
+Gibbs free energy including KE:    -17.9972079337 H         -489.7289 eV
+Potential Energy:                  -18.0171037574 H         -490.2703 eV
+MD Kinetic Energy:                   0.0198958236 H            0.5414 eV
+Total MD Energy:                   -17.9972079337 H         -489.7289 eV
+MD Temperature:                      0.0008842588 au         279.2265 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -3.35846445  -14.58474758    2.26601743 au
+Dipole moment:   -8.53636586  -37.07073366    5.75964228 Debye
+MD step: 5800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.243456E-06 au    -0.716271E+07 Pa
+Gibbs free energy:                 -18.0171211793 H         -490.2708 eV
+Gibbs free energy including KE:    -17.9972318991 H         -489.7296 eV
+Potential Energy:                  -18.0171211793 H         -490.2708 eV
+MD Kinetic Energy:                   0.0198892802 H            0.5412 eV
+Total MD Energy:                   -17.9972318991 H         -489.7296 eV
+MD Temperature:                      0.0008839680 au         279.1347 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -3.73518980  -15.03837033    2.62670896 au
+Dipole moment:   -9.49390625  -38.22372778    6.67642877 Debye
+MD step: 6000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.207171E-06 au    -0.609518E+07 Pa
+Gibbs free energy:                 -18.0186977798 H         -490.3137 eV
+Gibbs free energy including KE:    -17.9970996968 H         -489.7260 eV
+Potential Energy:                  -18.0186977798 H         -490.3137 eV
+MD Kinetic Energy:                   0.0215980830 H            0.5877 eV
+Total MD Energy:                   -17.9970996968 H         -489.7260 eV
+MD Temperature:                      0.0009599148 au         303.1168 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -4.05558964  -15.47675441    2.93281449 au
+Dipole moment:  -10.30828148  -39.33798906    7.45447147 Debye
+MD step: 6200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.873215E-07 au     0.256909E+07 Pa
+Gibbs free energy:                 -18.0194629023 H         -490.3345 eV
+Gibbs free energy including KE:    -17.9968844885 H         -489.7201 eV
+Potential Energy:                  -18.0194629023 H         -490.3345 eV
+MD Kinetic Energy:                   0.0225784137 H            0.6144 eV
+Total MD Energy:                   -17.9968844885 H         -489.7201 eV
+MD Temperature:                      0.0010034851 au         316.8751 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -4.44813992  -15.82359597    3.28879462 au
+Dipole moment:  -11.30604484  -40.21957243    8.35928279 Debye
+MD step: 6400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.461084E-06 au     0.135656E+08 Pa
+Gibbs free energy:                 -18.0189729243 H         -490.3212 eV
+Gibbs free energy including KE:    -17.9971801167 H         -489.7282 eV
+Potential Energy:                  -18.0189729243 H         -490.3212 eV
+MD Kinetic Energy:                   0.0217928076 H            0.5930 eV
+Total MD Energy:                   -17.9971801167 H         -489.7282 eV
+MD Temperature:                      0.0009685692 au         305.8496 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -4.81429581  -16.44114870    3.65571492 au
+Dipole moment:  -12.23672036  -41.78923503    9.29190123 Debye
+MD step: 6600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.505266E-06 au     0.148654E+08 Pa
+Gibbs free energy:                 -18.0184885573 H         -490.3080 eV
+Gibbs free energy including KE:    -17.9974110379 H         -489.7345 eV
+Potential Energy:                  -18.0184885573 H         -490.3080 eV
+MD Kinetic Energy:                   0.0210775194 H            0.5735 eV
+Total MD Energy:                   -17.9974110379 H         -489.7345 eV
+MD Temperature:                      0.0009367786 au         295.8109 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -5.19166399  -16.83696968    3.99879732 au
+Dipole moment:  -13.19589468  -42.79531170   10.16392980 Debye
+MD step: 6800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.259792E-06 au     0.764334E+07 Pa
+Gibbs free energy:                 -18.0217776221 H         -490.3975 eV
+Gibbs free energy including KE:    -17.9975597325 H         -489.7385 eV
+Potential Energy:                  -18.0217776221 H         -490.3975 eV
+MD Kinetic Energy:                   0.0242178897 H            0.6590 eV
+Total MD Energy:                   -17.9975597325 H         -489.7385 eV
+MD Temperature:                      0.0010763507 au         339.8842 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -5.54047851  -17.13338437    4.27692766 au
+Dipole moment:  -14.08249282  -43.54872275   10.87086667 Debye
+MD step: 7000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.281112E-06 au    -0.827059E+07 Pa
+Gibbs free energy:                 -18.0180817188 H         -490.2969 eV
+Gibbs free energy including KE:    -17.9976795980 H         -489.7418 eV
+Potential Energy:                  -18.0180817188 H         -490.2969 eV
+MD Kinetic Energy:                   0.0204021207 H            0.5552 eV
+Total MD Energy:                   -17.9976795980 H         -489.7418 eV
+MD Temperature:                      0.0009067609 au         286.3321 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -5.72561992  -17.29327148    4.52277427 au
+Dipole moment:  -14.55307539  -43.95511529   11.49574647 Debye
+MD step: 7200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.757989E-06 au    -0.223008E+08 Pa
+Gibbs free energy:                 -18.0165179494 H         -490.2544 eV
+Gibbs free energy including KE:    -17.9973287006 H         -489.7322 eV
+Potential Energy:                  -18.0165179494 H         -490.2544 eV
+MD Kinetic Energy:                   0.0191892488 H            0.5222 eV
+Total MD Energy:                   -17.9973287006 H         -489.7322 eV
+MD Temperature:                      0.0008528555 au         269.3101 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -6.36805309  -18.46619652    5.09333342 au
+Dipole moment:  -16.18597776  -46.93639360   12.94596327 Debye
+MD step: 7400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.447389E-06 au     0.131626E+08 Pa
+Gibbs free energy:                 -18.0181656651 H         -490.2992 eV
+Gibbs free energy including KE:    -17.9972793929 H         -489.7309 eV
+Potential Energy:                  -18.0181656651 H         -490.2992 eV
+MD Kinetic Energy:                   0.0208862721 H            0.5683 eV
+Total MD Energy:                   -17.9972793929 H         -489.7309 eV
+MD Temperature:                      0.0009282788 au         293.1269 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -6.24041146  -17.60073005    5.14043491 au
+Dipole moment:  -15.86154508  -44.73659708   13.06568334 Debye
+MD step: 7600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.379343E-06 au     0.111606E+08 Pa
+Gibbs free energy:                 -18.0202131053 H         -490.3549 eV
+Gibbs free energy including KE:    -17.9975883885 H         -489.7393 eV
+Potential Energy:                  -18.0202131053 H         -490.3549 eV
+MD Kinetic Energy:                   0.0226247167 H            0.6156 eV
+Total MD Energy:                   -17.9975883885 H         -489.7393 eV
+MD Temperature:                      0.0010055430 au         317.5250 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -6.62233801  -17.94843844    5.44231519 au
+Dipole moment:  -16.83230561  -45.62038371   13.83298653 Debye
+MD step: 7800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.367206E-06 au    -0.108036E+08 Pa
+Gibbs free energy:                 -18.0241261928 H         -490.4614 eV
+Gibbs free energy including KE:    -17.9978332174 H         -489.7460 eV
+Potential Energy:                  -18.0241261928 H         -490.4614 eV
+MD Kinetic Energy:                   0.0262929754 H            0.7155 eV
+Total MD Energy:                   -17.9978332174 H         -489.7460 eV
+MD Temperature:                      0.0011685767 au         369.0069 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -7.17800272  -18.79792414    5.89812652 au
+Dipole moment:  -18.24466455  -47.77956119   14.99154347 Debye
+MD step: 8000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.773883E-08 au    -0.227684E+06 Pa
+Gibbs free energy:                 -18.0200538589 H         -490.3506 eV
+Gibbs free energy including KE:    -17.9978776334 H         -489.7472 eV
+Potential Energy:                  -18.0200538589 H         -490.3506 eV
+MD Kinetic Energy:                   0.0221762254 H            0.6034 eV
+Total MD Energy:                   -17.9978776334 H         -489.7472 eV
+MD Temperature:                      0.0009856100 au         311.2307 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -7.39720680  -18.76891761    6.07928297 au
+Dipole moment:  -18.80182580  -47.70583391   15.45199727 Debye
+MD step: 8200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.349815E-06 au    -0.102919E+08 Pa
+Gibbs free energy:                 -18.0206990282 H         -490.3682 eV
+Gibbs free energy including KE:    -17.9979754835 H         -489.7498 eV
+Potential Energy:                  -18.0206990282 H         -490.3682 eV
+MD Kinetic Energy:                   0.0227235447 H            0.6183 eV
+Total MD Energy:                   -17.9979754835 H         -489.7498 eV
+MD Temperature:                      0.0010099353 au         318.9120 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -8.07288393  -20.00366110    6.64096970 au
+Dipole moment:  -20.51922588  -50.84423907   16.87966266 Debye
+MD step: 8400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.107269E-06 au     0.315596E+07 Pa
+Gibbs free energy:                 -18.0182733086 H         -490.3022 eV
+Gibbs free energy including KE:    -17.9981612318 H         -489.7549 eV
+Potential Energy:                  -18.0182733086 H         -490.3022 eV
+MD Kinetic Energy:                   0.0201120767 H            0.5473 eV
+Total MD Energy:                   -17.9981612318 H         -489.7549 eV
+MD Temperature:                      0.0008938701 au         282.2615 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -8.35856896  -20.24358562    7.02091918 au
+Dipole moment:  -21.24536485  -51.45406645   17.84539799 Debye
+MD step: 8600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.477202E-06 au     0.140398E+08 Pa
+Gibbs free energy:                 -18.0200993989 H         -490.3519 eV
+Gibbs free energy including KE:    -17.9983070516 H         -489.7589 eV
+Potential Energy:                  -18.0200993989 H         -490.3519 eV
+MD Kinetic Energy:                   0.0217923472 H            0.5930 eV
+Total MD Energy:                   -17.9983070516 H         -489.7589 eV
+MD Temperature:                      0.0009685488 au         305.8431 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -8.99897741  -21.23804327    7.57891791 au
+Dipole moment:  -22.87312090  -53.98172586   19.26368939 Debye
+MD step: 8800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.453387E-07 au     0.133391E+07 Pa
+Gibbs free energy:                 -18.0214707262 H         -490.3892 eV
+Gibbs free energy including KE:    -17.9988027368 H         -489.7723 eV
+Potential Energy:                  -18.0214707262 H         -490.3892 eV
+MD Kinetic Energy:                   0.0226679893 H            0.6168 eV
+Total MD Energy:                   -17.9988027368 H         -489.7723 eV
+MD Temperature:                      0.0010074662 au         318.1323 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:   -9.49754337  -21.79608621    8.10166539 au
+Dipole moment:  -24.14034929  -55.40012965   20.59238107 Debye
+MD step: 9000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.394438E-06 au    -0.116048E+08 Pa
+Gibbs free energy:                 -18.0171463098 H         -490.2715 eV
+Gibbs free energy including KE:    -17.9989858670 H         -489.7773 eV
+Potential Energy:                  -18.0171463098 H         -490.2715 eV
+MD Kinetic Energy:                   0.0181604428 H            0.4942 eV
+Total MD Energy:                   -17.9989858670 H         -489.7773 eV
+MD Temperature:                      0.0008071308 au         254.8714 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -10.70490744  -24.01633411    9.18113215 au
+Dipole moment:  -27.20916289  -61.04343737   23.33611212 Debye
+MD step: 9200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.174794E-06 au    -0.514261E+07 Pa
+Gibbs free energy:                 -18.0226369657 H         -490.4209 eV
+Gibbs free energy including KE:    -17.9991486257 H         -489.7818 eV
+Potential Energy:                  -18.0226369657 H         -490.4209 eV
+MD Kinetic Energy:                   0.0234883400 H            0.6392 eV
+Total MD Energy:                   -17.9991486257 H         -489.7818 eV
+MD Temperature:                      0.0010439262 au         329.6454 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -10.66041779  -23.29791432    9.15015139 au
+Dipole moment:  -27.09608147  -59.21739624   23.25736687 Debye
+MD step: 9400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.781649E-06 au     0.229969E+08 Pa
+Gibbs free energy:                 -18.0228003444 H         -490.4253 eV
+Gibbs free energy including KE:    -17.9995818764 H         -489.7935 eV
+Potential Energy:                  -18.0228003444 H         -490.4253 eV
+MD Kinetic Energy:                   0.0232184679 H            0.6318 eV
+Total MD Energy:                   -17.9995818764 H         -489.7935 eV
+MD Temperature:                      0.0010319319 au         325.8579 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -11.58220403  -24.67044302   10.03822112 au
+Dipole moment:  -29.43902858  -62.70601652   25.51461515 Debye
+MD step: 9600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.152054E-06 au    -0.447359E+07 Pa
+Gibbs free energy:                 -18.0200848632 H         -490.3515 eV
+Gibbs free energy including KE:    -17.9998590399 H         -489.8011 eV
+Potential Energy:                  -18.0200848632 H         -490.3515 eV
+MD Kinetic Energy:                   0.0202258232 H            0.5504 eV
+Total MD Energy:                   -17.9998590399 H         -489.8011 eV
+MD Temperature:                      0.0008989255 au         283.8579 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -11.85210183  -24.87677868   10.38515417 au
+Dipole moment:  -30.12504042  -63.23046949   26.39643109 Debye
+MD step: 9800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.623382E-07 au    -0.183405E+07 Pa
+Gibbs free energy:                 -18.0206511227 H         -490.3669 eV
+Gibbs free energy including KE:    -17.9998365968 H         -489.8005 eV
+Potential Energy:                  -18.0206511227 H         -490.3669 eV
+MD Kinetic Energy:                   0.0208145260 H            0.5664 eV
+Total MD Energy:                   -17.9998365968 H         -489.8005 eV
+MD Temperature:                      0.0009250900 au         292.1200 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -12.09011148  -24.64389718   10.64707275 au
+Dipole moment:  -30.73000065  -62.63854371   27.06216177 Debye
+MD step: 10000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.233930E-06 au    -0.688246E+07 Pa
+Gibbs free energy:                 -18.0206194767 H         -490.3660 eV
+Gibbs free energy including KE:    -17.9997968044 H         -489.7994 eV
+Potential Energy:                  -18.0206194767 H         -490.3660 eV
+MD Kinetic Energy:                   0.0208226724 H            0.5666 eV
+Total MD Energy:                   -17.9997968044 H         -489.7994 eV
+MD Temperature:                      0.0009254521 au         292.2343 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -12.06691701  -24.16411341   10.77743502 au
+Dipole moment:  -30.67104618  -61.41905491   27.39350962 Debye
+MD step: 10200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.498088E-06 au    -0.146543E+08 Pa
+Gibbs free energy:                 -18.0213763572 H         -490.3866 eV
+Gibbs free energy including KE:    -17.9995438594 H         -489.7925 eV
+Potential Energy:                  -18.0213763572 H         -490.3866 eV
+MD Kinetic Energy:                   0.0218324978 H            0.5941 eV
+Total MD Energy:                   -17.9995438594 H         -489.7925 eV
+MD Temperature:                      0.0009703332 au         306.4066 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -12.09408133  -23.58096201   10.86460171 au
+Dipole moment:  -30.74009100  -59.93683178   27.61506527 Debye
+MD step: 10400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.484383E-06 au     0.142510E+08 Pa
+Gibbs free energy:                 -18.0189033675 H         -490.3193 eV
+Gibbs free energy including KE:    -17.9993189694 H         -489.7864 eV
+Potential Energy:                  -18.0189033675 H         -490.3193 eV
+MD Kinetic Energy:                   0.0195843981 H            0.5329 eV
+Total MD Energy:                   -17.9993189694 H         -489.7864 eV
+MD Temperature:                      0.0008704177 au         274.8558 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -12.12120674  -23.17706287   11.00232770 au
+Dipole moment:  -30.80903692  -58.91022247   27.96512985 Debye
+MD step: 10600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.848579E-07 au     0.249660E+07 Pa
+Gibbs free energy:                 -18.0186159892 H         -490.3115 eV
+Gibbs free energy including KE:    -17.9989026153 H         -489.7751 eV
+Potential Energy:                  -18.0186159892 H         -490.3115 eV
+MD Kinetic Energy:                   0.0197133738 H            0.5364 eV
+Total MD Energy:                   -17.9989026153 H         -489.7751 eV
+MD Temperature:                      0.0008761499 au         276.6659 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -12.29685651  -22.99746190   11.27056852 au
+Dipole moment:  -31.25549416  -58.45372230   28.64693005 Debye
+MD step: 10800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.882268E-07 au     0.259572E+07 Pa
+Gibbs free energy:                 -18.0207441882 H         -490.3694 eV
+Gibbs free energy including KE:    -17.9985024966 H         -489.7642 eV
+Potential Energy:                  -18.0207441882 H         -490.3694 eV
+MD Kinetic Energy:                   0.0222416916 H            0.6052 eV
+Total MD Energy:                   -17.9985024966 H         -489.7642 eV
+MD Temperature:                      0.0009885196 au         312.1494 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -13.02002978  -23.84033693   12.03356655 au
+Dipole moment:  -33.09361741  -60.59609713   30.58627776 Debye
+MD step: 11000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.223121E-06 au    -0.656443E+07 Pa
+Gibbs free energy:                 -18.0183985197 H         -490.3056 eV
+Gibbs free energy including KE:    -17.9982361128 H         -489.7569 eV
+Potential Energy:                  -18.0183985197 H         -490.3056 eV
+MD Kinetic Energy:                   0.0201624069 H            0.5486 eV
+Total MD Energy:                   -17.9982361128 H         -489.7569 eV
+MD Temperature:                      0.0008961070 au         282.9679 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -13.12106843  -23.55508841   12.28143777 au
+Dipole moment:  -33.35043204  -59.87106765   31.21630361 Debye
+MD step: 11200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.421803E-06 au     0.124099E+08 Pa
+Gibbs free energy:                 -18.0213759767 H         -490.3866 eV
+Gibbs free energy including KE:    -17.9983347294 H         -489.7596 eV
+Potential Energy:                  -18.0213759767 H         -490.3866 eV
+MD Kinetic Energy:                   0.0230412473 H            0.6270 eV
+Total MD Energy:                   -17.9983347294 H         -489.7596 eV
+MD Temperature:                      0.0010240554 au         323.3707 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -12.90515485  -22.84006310   12.14456341 au
+Dipole moment:  -32.80163442  -58.05365444   30.86840367 Debye
+MD step: 11400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.371763E-06 au     0.109376E+08 Pa
+Gibbs free energy:                 -18.0186513455 H         -490.3124 eV
+Gibbs free energy including KE:    -17.9980428035 H         -489.7517 eV
+Potential Energy:                  -18.0186513455 H         -490.3124 eV
+MD Kinetic Energy:                   0.0206085420 H            0.5608 eV
+Total MD Energy:                   -17.9980428035 H         -489.7517 eV
+MD Temperature:                      0.0009159352 au         289.2291 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -13.52776942  -23.52612094   12.93232107 au
+Dipole moment:  -34.38416295  -59.79743967   32.87068407 Debye
+MD step: 11600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.479373E-06 au    -0.141036E+08 Pa
+Gibbs free energy:                 -18.0183709969 H         -490.3048 eV
+Gibbs free energy including KE:    -17.9977083187 H         -489.7426 eV
+Potential Energy:                  -18.0183709969 H         -490.3048 eV
+MD Kinetic Energy:                   0.0206626782 H            0.5623 eV
+Total MD Energy:                   -17.9977083187 H         -489.7426 eV
+MD Temperature:                      0.0009183413 au         289.9889 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -13.50069343  -23.11601656   13.00758526 au
+Dipole moment:  -34.31534263  -58.75505821   33.06198658 Debye
+MD step: 11800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.574784E-07 au     0.169107E+07 Pa
+Gibbs free energy:                 -18.0208539578 H         -490.3724 eV
+Gibbs free energy including KE:    -17.9978696790 H         -489.7470 eV
+Potential Energy:                  -18.0208539578 H         -490.3724 eV
+MD Kinetic Energy:                   0.0229842788 H            0.6254 eV
+Total MD Energy:                   -17.9978696790 H         -489.7470 eV
+MD Temperature:                      0.0010215235 au         322.5712 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -13.97447470  -23.49357175   13.48276960 au
+Dipole moment:  -35.51957460  -59.71470786   34.26978479 Debye
+MD step: 12000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.303912E-06 au    -0.894139E+07 Pa
+Gibbs free energy:                 -18.0218580010 H         -490.3997 eV
+Gibbs free energy including KE:    -17.9977732689 H         -489.7443 eV
+Potential Energy:                  -18.0218580010 H         -490.3997 eV
+MD Kinetic Energy:                   0.0240847321 H            0.6554 eV
+Total MD Energy:                   -17.9977732689 H         -489.7443 eV
+MD Temperature:                      0.0010704325 au         338.0155 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -14.61647123  -24.10914430   14.20054297 au
+Dipole moment:  -37.15136715  -61.27933734   36.09418287 Debye
+MD step: 12200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.476806E-06 au     0.140281E+08 Pa
+Gibbs free energy:                 -18.0169658053 H         -490.2666 eV
+Gibbs free energy including KE:    -17.9976510913 H         -489.7410 eV
+Potential Energy:                  -18.0169658053 H         -490.2666 eV
+MD Kinetic Energy:                   0.0193147139 H            0.5256 eV
+Total MD Energy:                   -17.9976510913 H         -489.7410 eV
+MD Temperature:                      0.0008584317 au         271.0710 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -14.88992085  -24.31314107   14.58660955 au
+Dipole moment:  -37.84640681  -61.79784546   37.07546633 Debye
+MD step: 12400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.599396E-06 au     0.176348E+08 Pa
+Gibbs free energy:                 -18.0178053669 H         -490.2894 eV
+Gibbs free energy including KE:    -17.9974530331 H         -489.7356 eV
+Potential Energy:                  -18.0178053669 H         -490.2894 eV
+MD Kinetic Energy:                   0.0203523338 H            0.5538 eV
+Total MD Energy:                   -17.9974530331 H         -489.7356 eV
+MD Temperature:                      0.0009045482 au         285.6334 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -14.88280276  -23.91345608   14.66440713 au
+Dipole moment:  -37.82831442  -60.78194746   37.27320806 Debye
+MD step: 12600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.316536E-06 au    -0.931281E+07 Pa
+Gibbs free energy:                 -18.0222256698 H         -490.4097 eV
+Gibbs free energy including KE:    -17.9975152071 H         -489.7373 eV
+Potential Energy:                  -18.0222256698 H         -490.4097 eV
+MD Kinetic Energy:                   0.0247104628 H            0.6724 eV
+Total MD Energy:                   -17.9975152071 H         -489.7373 eV
+MD Temperature:                      0.0010982428 au         346.7972 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -15.71859516  -24.83962073   15.60453790 au
+Dipole moment:  -39.95268697  -63.13602338   39.66278232 Debye
+MD step: 12800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.343143E-06 au    -0.100956E+08 Pa
+Gibbs free energy:                 -18.0193713889 H         -490.3320 eV
+Gibbs free energy including KE:    -17.9974793988 H         -489.7363 eV
+Potential Energy:                  -18.0193713889 H         -490.3320 eV
+MD Kinetic Energy:                   0.0218919901 H            0.5957 eV
+Total MD Energy:                   -17.9974793988 H         -489.7363 eV
+MD Temperature:                      0.0009729773 au         307.2416 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -15.98598732  -24.90756547   15.94069233 au
+Dipole moment:  -40.63233011  -63.30872171   40.51720172 Debye
+MD step: 13000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.331405E-06 au    -0.975026E+07 Pa
+Gibbs free energy:                 -18.0188671802 H         -490.3183 eV
+Gibbs free energy including KE:    -17.9976730756 H         -489.7416 eV
+Potential Energy:                  -18.0188671802 H         -490.3183 eV
+MD Kinetic Energy:                   0.0211941046 H            0.5767 eV
+Total MD Energy:                   -17.9976730756 H         -489.7416 eV
+MD Temperature:                      0.0009419602 au         297.4472 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -16.32794974  -24.91452540   16.23639415 au
+Dipole moment:  -41.50151196  -63.32641208   41.26880085 Debye
+MD step: 13200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.308999E-06 au     0.909108E+07 Pa
+Gibbs free energy:                 -18.0171894191 H         -490.2727 eV
+Gibbs free energy including KE:    -17.9975438387 H         -489.7381 eV
+Potential Energy:                  -18.0171894191 H         -490.2727 eV
+MD Kinetic Energy:                   0.0196455804 H            0.5346 eV
+Total MD Energy:                   -17.9975438387 H         -489.7381 eV
+MD Temperature:                      0.0008731369 au         275.7145 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -17.09063904  -25.72390052   17.13289500 au
+Dipole moment:  -43.44007495  -65.38363862   43.54747889 Debye
+MD step: 13400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.422905E-07 au     0.124423E+07 Pa
+Gibbs free energy:                 -18.0204535179 H         -490.3615 eV
+Gibbs free energy including KE:    -17.9976567423 H         -489.7412 eV
+Potential Energy:                  -18.0204535179 H         -490.3615 eV
+MD Kinetic Energy:                   0.0227967756 H            0.6203 eV
+Total MD Energy:                   -17.9976567423 H         -489.7412 eV
+MD Temperature:                      0.0010131900 au         319.9397 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -17.04548990  -25.37637607   17.15853107 au
+Dipole moment:  -43.32531728  -64.50031948   43.61263929 Debye
+MD step: 13600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.120781E-06 au    -0.355350E+07 Pa
+Gibbs free energy:                 -18.0204660429 H         -490.3618 eV
+Gibbs free energy including KE:    -17.9979391384 H         -489.7488 eV
+Potential Energy:                  -18.0204660429 H         -490.3618 eV
+MD Kinetic Energy:                   0.0225269044 H            0.6130 eV
+Total MD Energy:                   -17.9979391384 H         -489.7488 eV
+MD Temperature:                      0.0010011958 au         316.1522 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -17.89314621  -26.32853850   18.24705497 au
+Dipole moment:  -45.47984489  -66.92047519   46.37939128 Debye
+MD step: 13800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.135250E-06 au     0.397920E+07 Pa
+Gibbs free energy:                 -18.0193651708 H         -490.3319 eV
+Gibbs free energy including KE:    -17.9981163747 H         -489.7537 eV
+Potential Energy:                  -18.0193651708 H         -490.3319 eV
+MD Kinetic Energy:                   0.0212487961 H            0.5782 eV
+Total MD Energy:                   -17.9981163747 H         -489.7537 eV
+MD Temperature:                      0.0009443909 au         298.2147 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -18.35559666  -26.71115929   18.76205282 au
+Dipole moment:  -46.65527677  -67.89300029   47.68838536 Debye
+MD step: 14000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.107776E-06 au     0.317088E+07 Pa
+Gibbs free energy:                 -18.0217947535 H         -490.3980 eV
+Gibbs free energy including KE:    -17.9986347748 H         -489.7678 eV
+Potential Energy:                  -18.0217947535 H         -490.3980 eV
+MD Kinetic Energy:                   0.0231599786 H            0.6302 eV
+Total MD Energy:                   -17.9986347748 H         -489.7678 eV
+MD Temperature:                      0.0010293324 au         325.0371 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -18.72232178  -26.85094597   19.22756034 au
+Dipole moment:  -47.58739914  -68.24830264   48.87158756 Debye
+MD step: 14200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.580051E-06 au     0.170657E+08 Pa
+Gibbs free energy:                 -18.0215803661 H         -490.3922 eV
+Gibbs free energy including KE:    -17.9990549685 H         -489.7792 eV
+Potential Energy:                  -18.0215803661 H         -490.3922 eV
+MD Kinetic Energy:                   0.0225253976 H            0.6129 eV
+Total MD Energy:                   -17.9990549685 H         -489.7792 eV
+MD Temperature:                      0.0010011288 au         316.1311 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -19.29412073  -27.34052428   19.82364440 au
+Dipole moment:  -49.04076720  -69.49268668   50.38668222 Debye
+MD step: 14400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.680870E-07 au     0.200319E+07 Pa
+Gibbs free energy:                 -18.0248611447 H         -490.4814 eV
+Gibbs free energy including KE:    -17.9996556532 H         -489.7956 eV
+Potential Energy:                  -18.0248611447 H         -490.4814 eV
+MD Kinetic Energy:                   0.0252054915 H            0.6859 eV
+Total MD Energy:                   -17.9996556532 H         -489.7956 eV
+MD Temperature:                      0.0011202441 au         353.7447 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -20.99764520  -29.62409657   21.66227343 au
+Dipole moment:  -53.37069487  -75.29694896   55.06001146 Debye
+MD step: 14600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.310672E-06 au    -0.914027E+07 Pa
+Gibbs free energy:                 -18.0207984384 H         -490.3709 eV
+Gibbs free energy including KE:    -18.0000408264 H         -489.8060 eV
+Potential Energy:                  -18.0207984384 H         -490.3709 eV
+MD Kinetic Energy:                   0.0207576120 H            0.5648 eV
+Total MD Energy:                   -18.0000408264 H         -489.8060 eV
+MD Temperature:                      0.0009225605 au         291.3212 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -21.77888388  -30.39719254   22.57612736 au
+Dipole moment:  -55.35640569  -77.26196306   57.38279663 Debye
+MD step: 14800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.170391E-06 au    -0.501307E+07 Pa
+Gibbs free energy:                 -18.0212907240 H         -490.3843 eV
+Gibbs free energy including KE:    -18.0002137023 H         -489.8107 eV
+Potential Energy:                  -18.0212907240 H         -490.3843 eV
+MD Kinetic Energy:                   0.0210770217 H            0.5735 eV
+Total MD Energy:                   -18.0002137023 H         -489.8107 eV
+MD Temperature:                      0.0009367565 au         295.8040 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -22.78405346  -31.59114895   23.73134916 au
+Dipole moment:  -57.91129211  -80.29669780   60.31907780 Debye
+MD step: 15000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.879518E-07 au    -0.258763E+07 Pa
+Gibbs free energy:                 -18.0208283894 H         -490.3717 eV
+Gibbs free energy including KE:    -18.0004197633 H         -489.8163 eV
+Potential Energy:                  -18.0208283894 H         -490.3717 eV
+MD Kinetic Energy:                   0.0204086260 H            0.5553 eV
+Total MD Energy:                   -18.0004197633 H         -489.8163 eV
+MD Temperature:                      0.0009070500 au         286.4234 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -22.53907614  -30.86707604   23.45990893 au
+Dipole moment:  -57.28862183  -78.45628790   59.62914551 Debye
+MD step: 15200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.412507E-06 au     0.121364E+08 Pa
+Gibbs free energy:                 -18.0219709358 H         -490.4028 eV
+Gibbs free energy including KE:    -18.0004752594 H         -489.8179 eV
+Potential Energy:                  -18.0219709358 H         -490.4028 eV
+MD Kinetic Energy:                   0.0214956764 H            0.5849 eV
+Total MD Energy:                   -18.0004752594 H         -489.8179 eV
+MD Temperature:                      0.0009553634 au         301.6795 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -22.84366851  -31.16742787   23.81257670 au
+Dipole moment:  -58.06281847  -79.21970615   60.52553764 Debye
+MD step: 15400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.200683E-06 au    -0.590428E+07 Pa
+Gibbs free energy:                 -18.0242968931 H         -490.4661 eV
+Gibbs free energy including KE:    -18.0004193720 H         -489.8163 eV
+Potential Energy:                  -18.0242968931 H         -490.4661 eV
+MD Kinetic Energy:                   0.0238775211 H            0.6497 eV
+Total MD Energy:                   -18.0004193720 H         -489.8163 eV
+MD Temperature:                      0.0010612232 au         335.1074 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -22.14615884  -30.06187756   23.15169853 au
+Dipole moment:  -56.28992560  -76.40967732   58.84575275 Debye
+MD step: 15600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.318870E-06 au    -0.938149E+07 Pa
+Gibbs free energy:                 -18.0245336263 H         -490.4725 eV
+Gibbs free energy including KE:    -18.0002770365 H         -489.8125 eV
+Potential Energy:                  -18.0245336263 H         -490.4725 eV
+MD Kinetic Energy:                   0.0242565898 H            0.6601 eV
+Total MD Energy:                   -18.0002770365 H         -489.8125 eV
+MD Temperature:                      0.0010780707 au         340.4274 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -22.32880633  -30.25528964   23.44522990 au
+Dipole moment:  -56.75416924  -76.90128183   59.59183514 Debye
+MD step: 15800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.276588E-06 au     0.813749E+07 Pa
+Gibbs free energy:                 -18.0246763652 H         -490.4764 eV
+Gibbs free energy including KE:    -18.0000794992 H         -489.8071 eV
+Potential Energy:                  -18.0246763652 H         -490.4764 eV
+MD Kinetic Energy:                   0.0245968660 H            0.6693 eV
+Total MD Energy:                   -18.0000794992 H         -489.8071 eV
+MD Temperature:                      0.0010931940 au         345.2030 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -21.56231669  -29.24380841   22.83332227 au
+Dipole moment:  -54.80594674  -74.33035277   58.03652095 Debye
+MD step: 16000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.132148E-06 au     0.388793E+07 Pa
+Gibbs free energy:                 -18.0186830411 H         -490.3133 eV
+Gibbs free energy including KE:    -17.9996497263 H         -489.7954 eV
+Potential Energy:                  -18.0186830411 H         -490.3133 eV
+MD Kinetic Energy:                   0.0190333148 H            0.5179 eV
+Total MD Energy:                   -17.9996497263 H         -489.7954 eV
+MD Temperature:                      0.0008459251 au         267.1217 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -21.59780737  -29.10266512   22.83984333 au
+Dipole moment:  -54.89615506  -73.97160229   58.05309583 Debye
+MD step: 16200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.433023E-06 au     0.127400E+08 Pa
+Gibbs free energy:                 -18.0198234196 H         -490.3443 eV
+Gibbs free energy including KE:    -17.9991913971 H         -489.7829 eV
+Potential Energy:                  -18.0198234196 H         -490.3443 eV
+MD Kinetic Energy:                   0.0206320226 H            0.5614 eV
+Total MD Energy:                   -17.9991913971 H         -489.7829 eV
+MD Temperature:                      0.0009169788 au         289.5587 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -21.81977956  -29.36098270   23.14148860 au
+Dipole moment:  -55.46035213  -74.62818016   58.81980171 Debye
+MD step: 16400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.300943E-06 au    -0.885405E+07 Pa
+Gibbs free energy:                 -18.0205448538 H         -490.3640 eV
+Gibbs free energy including KE:    -17.9991281021 H         -489.7812 eV
+Potential Energy:                  -18.0205448538 H         -490.3640 eV
+MD Kinetic Energy:                   0.0214167517 H            0.5828 eV
+Total MD Energy:                   -17.9991281021 H         -489.7812 eV
+MD Temperature:                      0.0009518556 au         300.5719 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -22.30912837  -29.96964019   23.74619116 au
+Dipole moment:  -56.70415285  -76.17523330   60.35680241 Debye
+MD step: 16600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.292795E-06 au    -0.861432E+07 Pa
+Gibbs free energy:                 -18.0199695186 H         -490.3483 eV
+Gibbs free energy including KE:    -17.9990574570 H         -489.7793 eV
+Potential Energy:                  -18.0199695186 H         -490.3483 eV
+MD Kinetic Energy:                   0.0209120616 H            0.5690 eV
+Total MD Energy:                   -17.9990574570 H         -489.7793 eV
+MD Temperature:                      0.0009294250 au         293.4888 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -22.64426686  -30.33023899   24.13985528 au
+Dipole moment:  -57.55598999  -77.09178409   61.35739689 Debye
+MD step: 16800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.164213E-07 au     0.483132E+06 Pa
+Gibbs free energy:                 -18.0209657777 H         -490.3754 eV
+Gibbs free energy including KE:    -17.9993672811 H         -489.7877 eV
+Potential Energy:                  -18.0209657777 H         -490.3754 eV
+MD Kinetic Energy:                   0.0215984966 H            0.5877 eV
+Total MD Energy:                   -17.9993672811 H         -489.7877 eV
+MD Temperature:                      0.0009599332 au         303.1226 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -23.00416496  -30.77552931   24.52318184 au
+Dipole moment:  -58.47075980  -78.22359929   62.33171589 Debye
+MD step: 17000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.300808E-06 au     0.885009E+07 Pa
+Gibbs free energy:                 -18.0194821900 H         -490.3351 eV
+Gibbs free energy including KE:    -17.9993954011 H         -489.7885 eV
+Potential Energy:                  -18.0194821900 H         -490.3351 eV
+MD Kinetic Energy:                   0.0200867888 H            0.5466 eV
+Total MD Energy:                   -17.9993954011 H         -489.7885 eV
+MD Temperature:                      0.0008927462 au         281.9066 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -23.54068162  -31.44336684   25.17689075 au
+Dipole moment:  -59.83444922  -79.92107312   63.99327835 Debye
+MD step: 17200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.204918E-06 au     0.602888E+07 Pa
+Gibbs free energy:                 -18.0218317398 H         -490.3990 eV
+Gibbs free energy including KE:    -17.9994086530 H         -489.7888 eV
+Potential Energy:                  -18.0218317398 H         -490.3990 eV
+MD Kinetic Energy:                   0.0224230868 H            0.6102 eV
+Total MD Energy:                   -17.9994086530 H         -489.7888 eV
+MD Temperature:                      0.0009965816 au         314.6952 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -23.03232263  -30.63068942   24.65000085 au
+Dipole moment:  -58.54232947  -77.85545298   62.65405769 Debye
+MD step: 17400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.523645E-06 au    -0.154061E+08 Pa
+Gibbs free energy:                 -18.0200706940 H         -490.3511 eV
+Gibbs free energy including KE:    -17.9994541194 H         -489.7901 eV
+Potential Energy:                  -18.0200706940 H         -490.3511 eV
+MD Kinetic Energy:                   0.0206165746 H            0.5610 eV
+Total MD Energy:                   -17.9994541194 H         -489.7901 eV
+MD Temperature:                      0.0009162922 au         289.3418 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -24.55909560  -32.64921191   26.40650242 au
+Dipole moment:  -62.42299959  -82.98602580   67.11863971 Debye
+MD step: 17600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.932193E-07 au     0.274261E+07 Pa
+Gibbs free energy:                 -18.0212073351 H         -490.3820 eV
+Gibbs free energy including KE:    -17.9991449155 H         -489.7817 eV
+Potential Energy:                  -18.0212073351 H         -490.3820 eV
+MD Kinetic Energy:                   0.0220624195 H            0.6003 eV
+Total MD Energy:                   -17.9991449155 H         -489.7817 eV
+MD Temperature:                      0.0009805520 au         309.6335 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -23.71366625  -31.32638396   25.39617930 au
+Dipole moment:  -60.27413233  -79.62373227   64.55065428 Debye
+MD step: 17800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.269218E-06 au     0.792067E+07 Pa
+Gibbs free energy:                 -18.0193602360 H         -490.3317 eV
+Gibbs free energy including KE:    -17.9989367800 H         -489.7760 eV
+Potential Energy:                  -18.0193602360 H         -490.3317 eV
+MD Kinetic Energy:                   0.0204234559 H            0.5558 eV
+Total MD Energy:                   -17.9989367800 H         -489.7760 eV
+MD Temperature:                      0.0009077092 au         286.6315 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -23.82075473  -31.49414165   25.64656799 au
+Dipole moment:  -60.54632413  -80.05012981   65.18707891 Debye
+MD step: 18000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.205513E-07 au     0.604640E+06 Pa
+Gibbs free energy:                 -18.0177953283 H         -490.2892 eV
+Gibbs free energy including KE:    -17.9987321823 H         -489.7704 eV
+Potential Energy:                  -18.0177953283 H         -490.2892 eV
+MD Kinetic Energy:                   0.0190631460 H            0.5187 eV
+Total MD Energy:                   -17.9987321823 H         -489.7704 eV
+MD Temperature:                      0.0008472509 au         267.5404 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -24.07850959  -31.82416613   26.05140828 au
+Dipole moment:  -61.20147167  -80.88896843   66.21608036 Debye
+MD step: 18200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.112750E-06 au     0.331721E+07 Pa
+Gibbs free energy:                 -18.0195635694 H         -490.3373 eV
+Gibbs free energy including KE:    -17.9988060273 H         -489.7724 eV
+Potential Energy:                  -18.0195635694 H         -490.3373 eV
+MD Kinetic Energy:                   0.0207575421 H            0.5648 eV
+Total MD Energy:                   -17.9988060273 H         -489.7724 eV
+MD Temperature:                      0.0009225574 au         291.3202 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -24.26176977  -31.94212266   26.24470734 au
+Dipole moment:  -61.66727263  -81.18878405   66.70739760 Debye
+MD step: 18400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.129702E-06 au    -0.381597E+07 Pa
+Gibbs free energy:                 -18.0196140628 H         -490.3386 eV
+Gibbs free energy including KE:    -17.9986899126 H         -489.7693 eV
+Potential Energy:                  -18.0196140628 H         -490.3386 eV
+MD Kinetic Energy:                   0.0209241502 H            0.5694 eV
+Total MD Energy:                   -17.9986899126 H         -489.7693 eV
+MD Temperature:                      0.0009299622 au         293.6585 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -25.33385131  -33.24043242   27.59755857 au
+Dipole moment:  -64.39223232  -84.48875856   70.14600273 Debye
+MD step: 18600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.283630E-06 au     0.834468E+07 Pa
+Gibbs free energy:                 -18.0211937457 H         -490.3816 eV
+Gibbs free energy including KE:    -17.9987169051 H         -489.7700 eV
+Potential Energy:                  -18.0211937457 H         -490.3816 eV
+MD Kinetic Energy:                   0.0224768406 H            0.6116 eV
+Total MD Energy:                   -17.9987169051 H         -489.7700 eV
+MD Temperature:                      0.0009989707 au         315.4496 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -26.19341936  -34.38671378   28.56001888 au
+Dipole moment:  -66.57703656  -87.40231540   72.59233301 Debye
+MD step: 18800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.611104E-06 au     0.179793E+08 Pa
+Gibbs free energy:                 -18.0181414904 H         -490.2986 eV
+Gibbs free energy including KE:    -17.9987764344 H         -489.7716 eV
+Potential Energy:                  -18.0181414904 H         -490.2986 eV
+MD Kinetic Energy:                   0.0193650560 H            0.5269 eV
+Total MD Energy:                   -17.9987764344 H         -489.7716 eV
+MD Temperature:                      0.0008606692 au         271.7775 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -26.90379732  -35.13409893   29.33873976 au
+Dipole moment:  -68.38263737  -89.30197912   74.57164424 Debye
+MD step: 19000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.452842E-06 au     0.133231E+08 Pa
+Gibbs free energy:                 -18.0201570793 H         -490.3534 eV
+Gibbs free energy including KE:    -17.9989453293 H         -489.7762 eV
+Potential Energy:                  -18.0201570793 H         -490.3534 eV
+MD Kinetic Energy:                   0.0212117500 H            0.5772 eV
+Total MD Energy:                   -17.9989453293 H         -489.7762 eV
+MD Temperature:                      0.0009427444 au         297.6948 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -27.31904530  -35.66538541   29.85125725 au
+Dipole moment:  -69.43809255  -90.65237477   75.87433385 Debye
+MD step: 19200
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.126275E-06 au    -0.371514E+07 Pa
+Gibbs free energy:                 -18.0199884921 H         -490.3488 eV
+Gibbs free energy including KE:    -17.9993693803 H         -489.7878 eV
+Potential Energy:                  -18.0199884921 H         -490.3488 eV
+MD Kinetic Energy:                   0.0206191118 H            0.5611 eV
+Total MD Energy:                   -17.9993693803 H         -489.7878 eV
+MD Temperature:                      0.0009164050 au         289.3775 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -28.27403862  -36.82360459   30.97574320 au
+Dipole moment:  -71.86544365  -93.59627452   78.73249227 Debye
+MD step: 19400
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.442460E-06 au    -0.130176E+08 Pa
+Gibbs free energy:                 -18.0216216217 H         -490.3933 eV
+Gibbs free energy including KE:    -17.9994985069 H         -489.7913 eV
+Potential Energy:                  -18.0216216217 H         -490.3933 eV
+MD Kinetic Energy:                   0.0221231148 H            0.6020 eV
+Total MD Energy:                   -17.9994985069 H         -489.7913 eV
+MD Temperature:                      0.0009832495 au         310.4853 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -28.11886456  -36.51051680   30.78360549 au
+Dipole moment:  -71.47103050  -92.80048467   78.24412690 Debye
+MD step: 19600
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.290942E-06 au     0.855980E+07 Pa
+Gibbs free energy:                 -18.0228878366 H         -490.4277 eV
+Gibbs free energy including KE:    -17.9996578535 H         -489.7956 eV
+Potential Energy:                  -18.0228878366 H         -490.4277 eV
+MD Kinetic Energy:                   0.0232299831 H            0.6321 eV
+Total MD Energy:                   -17.9996578535 H         -489.7956 eV
+MD Temperature:                      0.0010324437 au         326.0195 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -27.42594773  -35.57043946   30.08252003 au
+Dipole moment:  -69.70981145  -90.41104620   76.46214526 Debye
+MD step: 19800
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                            0.570216E-07 au     0.167763E+07 Pa
+Gibbs free energy:                 -18.0201282201 H         -490.3526 eV
+Gibbs free energy including KE:    -17.9995992792 H         -489.7940 eV
+Potential Energy:                  -18.0201282201 H         -490.3526 eV
+MD Kinetic Energy:                   0.0205289409 H            0.5586 eV
+Total MD Energy:                   -17.9995992792 H         -489.7940 eV
+MD Temperature:                      0.0009123974 au         288.1120 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -28.39101307  -36.66624763   31.16143811 au
+Dipole moment:  -72.16276307  -93.19631300   79.20448170 Debye
+MD step: 20000
+Volume:                              0.182205E+06 au^3   0.270000E+05 A^3
+Pressure:                           -0.185805E-06 au    -0.546658E+07 Pa
+Gibbs free energy:                 -18.0218509758 H         -490.3995 eV
+Gibbs free energy including KE:    -17.9995038541 H         -489.7914 eV
+Potential Energy:                  -18.0218509758 H         -490.3995 eV
+MD Kinetic Energy:                   0.0223471217 H            0.6081 eV
+Total MD Energy:                   -17.9995038541 H         -489.7914 eV
+MD Temperature:                      0.0009932054 au         313.6291 K
+Warning: dipole moment is not defined absolutely!
+Dipole moment:  -28.76473000  -37.09268778   31.59707158 au
+Dipole moment:  -73.11265684  -94.28021581   80.31175161 Debye

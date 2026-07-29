@@ -1,0 +1,165 @@
+Geometry = GenFormat {
+ <<< toluol.gen
+}
+Driver = VelocityVerlet {
+  MovedAtoms = 1:-1
+  Steps = 200000
+  TimeStep [fs] = 0.5         # time interval between two MD steps
+  KeepStationary = Yes        # remove translational motion from the system
+  MDRestartFrequency=2000
+  OutputPrefix = "temp"
+  Thermostat = Berendsen {
+  Temperature [Kelvin] = 300.0
+  Timescale [fs] = 100.0      # damping constant
+  }
+#  ConvergentForcesOnly = No
+#  Xlbomd = {}                # XLBOMD does not work with thermostats or barostats yet (only works for the NVE ensemble)
+}
+Hamiltonian = DFTB {
+  SCC = Yes
+  MaxSCCIterations = 300
+  ForceEvaluation = Dynamics  # gives more accurate forces for non-converged charges (used in MD and not in Minim.)
+  ThirdOrderFull = Yes
+  HCorrection = Damping {
+    Exponent = 4.0
+  }
+#  HCorrection = H5 {}         # better describes H-bonds
+  HubbardDerivs = {
+    C = -0.1492
+    H = -0.1857
+#    N = -0.1535
+#    O = -0.1575
+#    S = -0.1100
+#   Cl = -0.0697
+  }
+  Dispersion = LennardJones {
+    Parameters = UFFParameters {}
+  }
+  SlaterKosterFiles = Type2FileNames {
+    Prefix = "/mnt/c/HOMEFOLDER/test/3ob-3-1/"
+    Separator = "-"
+    Suffix = ".skf"
+    LowerCaseTypeName = No
+  }
+  KPointsAndWeights = SupercellFolding {
+    1      0    0
+    0      1    0
+    0      0    1
+    0.0   0.0   0.0
+  }
+  Filling = Fermi {
+    Temperature [K] = 1000.0
+#    IndependentKFilling = No
+  }
+  MaxAngularMomentum = {
+    H = "s"
+    C = "p"
+#    N = "p"
+#    O = "p"
+#    S = "d"
+#   Cl = "d"
+  }
+  SpinPolarisation = Colinear {
+    UnpairedElectrons = 0.0  # this is kept constant during the run, unless the RelaxTotalSpin keyword says otherwise.
+    RelaxTotalSpin = Yes    # if "Yes" UnpairedElectrons keyword is only applied at initialisation, if "No" (default), the initial spin polarisation is kept constant during the entire run
+#    InitialSpins = {}
+  }
+  SpinConstants = {
+
+  H {  # 1 H: 1s1
+    # 1s
+    -0.07174  # 1s
+  }
+
+  C {  # 6 C: [1s2] 2s2 2p2
+    # 2s        2p
+    -0.03062  -0.02505  # 2s
+    -0.02505  -0.02265  # 2p
+  }
+
+ # N {  # 7 N: [1s2] 2s2 2p3
+    # 2s        2p
+#    -0.03318  -0.02755  # 2s
+#   -0.02755  -0.02545  # 2p
+#  }
+
+#  O {  # 8 O: [1s2] 2s2 3p4
+    # 2s        2p
+#    -0.03524  -0.02956  # 2s
+#    -0.02956  -0.02785  # 2p
+#  }
+
+#  S {  # 16 S: [Ne] 3s2 3p4 3d0
+#    # 3s        3p         3d
+#    -0.02137  -0.01699  -0.01699
+#    -0.01699  -0.01549  -0.01549
+#    -0.01699  -0.01549  -0.01549
+#  }
+#
+#  Cl {  # 17 Cl: [Ne] 3s2 3p5 3d0
+#    # 3s        3p         3d
+#    -0.02192  -0.01774   -0.01774  # 3s
+#    -0.01774  -0.01606   -0.01606  # 3p
+#    -0.01774  -0.01606   -0.01606  # 3d
+#  }
+
+    ShellResolvedSpin = Yes
+  }
+  Solver = RelativelyRobust {}
+#  Differentiation = FiniteDiff {
+#    Delta = 1.0E-2
+#  }
+#  PolynomialRepulsive = {}
+#  OrbitalResolvedSCC = No
+#  OldSKInterpolation = No
+#  ReadInitialCharges = No
+#  InitialCharges = {}
+#  SCCTolerance = 1.000000000000000E-005
+#  Mixer = Broyden {
+#    MixingParameter = 0.200000000000000
+#    InverseJacobiWeight = 1.000000000000000E-002
+#    MinimalWeight = 1.00000000000000
+#    MaximalWeight = 100000.000000000
+#    WeightFactor = 1.000000000000000E-002
+#  }
+#  EwaldParameter = 0.00000000000000
+#  EwaldTolerance = 1.000000000000000E-009
+#  ElectricField = {}
+  Charge = 0.0
+#  ThirdOrder = No
+#  ForceEvaluation = "Traditional"
+}
+Options = {
+  ShowFoldedCoords = Yes
+#  WriteDetailedOut = Yes
+#  WriteAutotestTag = No
+#  WriteDetailedXML = No
+#  WriteResultsTag = No
+#  RandomSeed = 0
+#  WriteHS = No
+#  WriteRealHS = No
+#  MinimiseMemoryUsage = No
+#  TimingVerbosity = 0
+#  WriteChargesAsText = No
+}
+#ParserOptions = {
+#  ParserVersion = 6
+#  WriteHSDInput = Yes
+#  WriteXMLInput = No
+#  StopAfterParsing = No
+#  IgnoreUnprocessedNodes = No
+#}
+#
+Parallel = {
+  UseOmpThreads = Yes
+ }
+#
+#ExcitedState = {}
+#Analysis = {
+#  ProjectStates = {}
+#  MullikenAnalysis = Yes
+#  AtomResolvedEnergies = No
+#  WriteEigenvectors = No
+#  WriteBandOut = Yes
+#  CalculateForces = No
+#}
